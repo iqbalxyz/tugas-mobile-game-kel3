@@ -6,7 +6,7 @@
     <ProductVersion>10.0.20506</ProductVersion>
     <SchemaVersion>2.0</SchemaVersion>
     <RootNamespace></RootNamespace>
-    <ProjectGuid>{918D068A-7E3C-4298-29EA-ED7C1CFF7415}</ProjectGuid>
+    <ProjectGuid>{B13B9F22-BA13-2F1B-5F76-6DFFFE04DE05}</ProjectGuid>
     <OutputType>Library</OutputType>
     <AppDesignerFolder>Properties</AppDesignerFolder>
     <AssemblyName>Assembly-CSharp</AssemblyName>
@@ -48,10 +48,10 @@
   <ItemGroup>
      <Compile Include="Assets\Scripts\AnimasiKnalpot.cs" />
      <Compile Include="Assets\Scripts\BulletBehaviour.cs" />
-     <Compile Include="Assets\Scripts\ColumnPool.cs" />
+     <Compile Include="Assets\Scripts\GabunganRoket.cs" />
+     <Compile Include="Assets\Scripts\GabunganTiang.cs" />
      <Compile Include="Assets\Scripts\GameController.cs" />
      <Compile Include="Assets\Scripts\MoveLeft.cs" />
-     <Compile Include="Assets\Scripts\PeluruPool.cs" />
      <Compile Include="Assets\Scripts\Pesawat.cs" />
      <Compile Include="Assets\Scripts\PressToStart.cs" />
      <Compile Include="Assets\Scripts\RepeatBg.cs" />
