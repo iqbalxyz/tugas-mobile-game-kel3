@@ -6,9 +6,10 @@ public class BulletBehaviour : MonoBehaviour {
 
 	public float speed = 4.5f;
 
+
 	// Use this for initialization
 	void Start () {
-		
+
 	}
 	
 	// Update is called once per frame
@@ -21,7 +22,7 @@ public class BulletBehaviour : MonoBehaviour {
 	}
 
 	private void OnTriggerEnter2D (Collider2D coll){
-		if (coll.CompareTag ("Peluru")) {
+		if (coll.CompareTag ("Roket")) {
 			Destroy (coll.gameObject);
 			Destroy (gameObject);
 		}

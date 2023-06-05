@@ -4,39 +4,36 @@ using UnityEngine;
 
 public class GabunganRoket : MonoBehaviour {
 
-	public int jumlahGabunganRoket = 5;
-	public GameObject roketPrefab;
-	public float spawnRate = 4f;
-	public float roketMin = -1f;
-	public float roketMax = 3.5f;
+	public GameObject rocketPrefab;
+	public float minY, maxY;
 
-	private  GameObject[] roket;
-	private Vector2 objectPoolPos = new Vector2 (-15f, -25f);
-	private float timeSinceLastSpawn;
-	private float spawnXPos = 10f;
-	private int currentRoket = 0;
+	float timer;
+	public float maxTime;
 
-	// Use this for initialization
 	void Start () {
-		roket = new GameObject[jumlahGabunganRoket];
+		SpawnRocket ();
+	}
 
-		for (int i = 0; i < jumlahGabunganRoket; i++) {
-			roket [i] = (GameObject)Instantiate (roketPrefab, objectPoolPos, Quaternion.identity);
+	void Update () {
+		timer += Time.deltaTime;
+		if (timer >= maxTime) {
+			SpawnRocket ();
+			timer = 0;
+		}
+
+		if (GameController.instance.gameOver == true) {
+			StopRocket ();
 		}
 	}
 
-	// Update is called once per frame
-	void Update () {
-		timeSinceLastSpawn += Time.deltaTime;
-		if (GameController.instance.gameOver == false && timeSinceLastSpawn >= spawnRate) {
-			timeSinceLastSpawn = 0;
-			float spawnYPos = Random.Range (roketMin, roketMax);
-			roket [currentRoket].transform.position = new Vector2 (spawnXPos, spawnYPos);
-			currentRoket++;
+	void SpawnRocket (){
+		float randYPos = Random.Range (minY, maxY);
 
-			if (currentRoket >= jumlahGabunganRoket) {
-				currentRoket = 0;
-			}
-		}
+		GameObject newRocket = Instantiate (rocketPrefab);
+		newRocket.transform.position = new Vector2 (transform.position.x, randYPos);
+	}
+
+	private void StopRocket () {
+		gameObject.GetComponent<GabunganRoket> ().enabled = false;
 	}
 }

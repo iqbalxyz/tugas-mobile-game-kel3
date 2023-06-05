@@ -6,7 +6,7 @@
     <ProductVersion>10.0.20506</ProductVersion>
     <SchemaVersion>2.0</SchemaVersion>
     <RootNamespace></RootNamespace>
-    <ProjectGuid>{B13B9F22-BA13-2F1B-5F76-6DFFFE04DE05}</ProjectGuid>
+    <ProjectGuid>{55323E6E-AD25-A97A-1C2C-22E90C43F273}</ProjectGuid>
     <OutputType>Library</OutputType>
     <AppDesignerFolder>Properties</AppDesignerFolder>
     <AssemblyName>Assembly-CSharp</AssemblyName>
@@ -51,11 +51,14 @@
      <Compile Include="Assets\Scripts\GabunganRoket.cs" />
      <Compile Include="Assets\Scripts\GabunganTiang.cs" />
      <Compile Include="Assets\Scripts\GameController.cs" />
+     <Compile Include="Assets\Scripts\InvisibleBarrier.cs" />
      <Compile Include="Assets\Scripts\MoveLeft.cs" />
      <Compile Include="Assets\Scripts\Pesawat.cs" />
      <Compile Include="Assets\Scripts\PressToStart.cs" />
      <Compile Include="Assets\Scripts\RepeatBg.cs" />
+     <Compile Include="Assets\Scripts\RocketBehaviour.cs" />
      <Compile Include="Assets\Scripts\ScrollingObject.cs" />
+     <Compile Include="Assets\Scripts\SoundManagerScript.cs" />
      <Compile Include="Assets\Scripts\Tiang.cs" />
  <Reference Include="UnityEngine.UI">
  <HintPath>C:/Program Files/Unity/Editor/Data/UnityExtensions/Unity/GUISystem/UnityEngine.UI.dll</HintPath>

@@ -8,6 +8,12 @@ public class PressToStart : MonoBehaviour {
 
 	private bool loadLock;
 
+	AudioSource music;
+
+	void Awake () {
+		music = GetComponent<AudioSource> ();
+	}
+
 	// Use this for initialization
 	void Start () {
 
@@ -25,5 +31,16 @@ public class PressToStart : MonoBehaviour {
 	void LoadScene(){
 		loadLock = true;
 		SceneManager.LoadScene (scene);
+	}
+
+	public void PlayMusic (){
+		if (music.isPlaying)
+			return; {
+			music.Play();
+		}
+	}
+
+	public void StopMusic (){
+		music.Stop ();
 	}
 }

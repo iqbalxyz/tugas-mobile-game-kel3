@@ -32,10 +32,17 @@ public class AnimasiKnalpot : MonoBehaviour {
 	}
 
 	public void Terbang (){
-		anim.SetTrigger ("Fly");
+		if (GameController.instance.gameOver == false) {
+			anim.SetTrigger ("Fly");
+		}
+
 	}
 
 	void OnCollisionEnter2D (){
+		isDead = true;
+	}
+
+	void OnTriggerEnter2D () {
 		isDead = true;
 	}
 }

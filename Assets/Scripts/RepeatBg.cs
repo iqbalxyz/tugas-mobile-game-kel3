@@ -23,10 +23,19 @@ public class RepeatBg : MonoBehaviour {
 		if (transform.position.x < -width) {
 			Reposisi ();
 		}
+
+		if (GameController.instance.gameOver == true) {
+			StopBackground ();
+		}
 	}
 
 	private void Reposisi(){
 		Vector2 vector = new Vector2 (width * 2f, 0);
 		transform.position = (Vector2)transform.position + vector;
 	}
+
+	private void StopBackground () {
+		gameObject.GetComponent<RepeatBg> ().enabled = false;
+	}
+		
 }
