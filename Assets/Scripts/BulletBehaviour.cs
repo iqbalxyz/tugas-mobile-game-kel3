@@ -22,7 +22,7 @@ public class BulletBehaviour : MonoBehaviour {
 	}
 
 	private void OnTriggerEnter2D (Collider2D coll){
-		if (coll.CompareTag ("Roket") || coll.CompareTag("Kamikaze")) {
+		if (coll.CompareTag ("Roket")) {
 			Destroy (coll.gameObject, 0.2f);
 			Destroy (gameObject);
 		}
