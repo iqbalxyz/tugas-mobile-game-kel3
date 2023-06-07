@@ -8,7 +8,9 @@ public class GameController : MonoBehaviour {
 
 	public static GameController instance;
 	public GameObject gameOverText;
+	public GameObject diBanzai;
 	public bool gameOver = false;
+	public bool isBanzai = false;
 	public float scrollSpeed = -1.5f;
 	public Text scoreText;
 
@@ -32,6 +34,10 @@ public class GameController : MonoBehaviour {
 		if (gameOver == true && Input.GetKey (KeyCode.Space)) {
 			SceneManager.LoadScene (SceneManager.GetActiveScene ().buildIndex);
 		}
+
+		if (isBanzai == true && Input.GetKey (KeyCode.Space)) {
+			SceneManager.LoadScene (SceneManager.GetActiveScene ().buildIndex);
+		}
 	}
 
 	public void PesawatSkor () {
@@ -45,6 +51,11 @@ public class GameController : MonoBehaviour {
 	public void Hancur () {
 		gameOverText.SetActive (true);
 		gameOver = true;
+	}
+
+	public void Banzai () {
+		diBanzai.SetActive (true);
+		isBanzai = true;
 	}
 
 }

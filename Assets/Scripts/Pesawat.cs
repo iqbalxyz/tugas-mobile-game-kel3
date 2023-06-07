@@ -49,6 +49,13 @@ public class Pesawat : MonoBehaviour {
 			SoundManagerScript.PlaySound ("hit");
 			Ledak ();
 		}
+
+		if (coll.CompareTag ("Kamikaze")) {
+			isDead = true;
+			GameController.instance.Banzai ();
+			SoundManagerScript.PlaySound ("hit");
+			Ledak ();
+		}
 	}
 
 	private void Ledak (){

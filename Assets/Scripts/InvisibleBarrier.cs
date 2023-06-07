@@ -15,11 +15,7 @@ public class InvisibleBarrier : MonoBehaviour {
 	}
 
 	private void OnTriggerEnter2D (Collider2D coll){
-		if (coll.CompareTag ("Peluru")) {
-			Destroy (coll.gameObject);
-		}
-
-		if (coll.CompareTag ("Roket")) {
+		if (coll.CompareTag ("Peluru") || coll.CompareTag ("Roket")) {
 			Destroy (coll.gameObject);
 		}
 	}

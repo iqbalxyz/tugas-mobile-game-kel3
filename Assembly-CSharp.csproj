@@ -47,14 +47,17 @@
   </ItemGroup>
   <ItemGroup>
      <Compile Include="Assets\Scripts\AnimasiKnalpot.cs" />
+     <Compile Include="Assets\Scripts\BackToMainMenu.cs" />
+     <Compile Include="Assets\Scripts\BanzaiPlane.cs" />
      <Compile Include="Assets\Scripts\BulletBehaviour.cs" />
+     <Compile Include="Assets\Scripts\GabunganBanzai.cs" />
      <Compile Include="Assets\Scripts\GabunganRoket.cs" />
      <Compile Include="Assets\Scripts\GabunganTiang.cs" />
      <Compile Include="Assets\Scripts\GameController.cs" />
      <Compile Include="Assets\Scripts\InvisibleBarrier.cs" />
+     <Compile Include="Assets\Scripts\MainMenu.cs" />
      <Compile Include="Assets\Scripts\MoveLeft.cs" />
      <Compile Include="Assets\Scripts\Pesawat.cs" />
-     <Compile Include="Assets\Scripts\PressToStart.cs" />
      <Compile Include="Assets\Scripts\RepeatBg.cs" />
      <Compile Include="Assets\Scripts\RocketBehaviour.cs" />
      <Compile Include="Assets\Scripts\ScrollingObject.cs" />

@@ -1,12 +1,11 @@
 ﻿<Properties StartupItem="Assembly-CSharp.csproj">
   <MonoDevelop.Ide.Workspace ActiveConfiguration="Debug" PreferredExecutionTarget="Unity.Instance.Unity Editor" />
-  <MonoDevelop.Ide.Workbench ActiveDocument="Assets\Scripts\GabunganRoket.cs">
+  <MonoDevelop.Ide.Workbench ActiveDocument="Assets\Scripts\BulletBehaviour.cs">
     <Files>
       <File FileName="Assets\Scripts\SoundManagerScript.cs" Line="1" Column="1" />
-      <File FileName="Assets\Scripts\GabunganRoket.cs" Line="26" Column="4" />
+      <File FileName="Assets\Scripts\GabunganRoket.cs" Line="1" Column="1" />
       <File FileName="Assets\Scripts\RepeatBg.cs" Line="1" Column="1" />
-      <File FileName="Assets\Scripts\GameController.cs" Line="1" Column="1" />
-      <File FileName="Assets\Scripts\BulletBehaviour.cs" Line="1" Column="1" />
+      <File FileName="Assets\Scripts\BulletBehaviour.cs" Line="26" Column="33" />
       <File FileName="Assets\Scripts\InvisibleBarrier.cs" Line="1" Column="1" />
       <File FileName="Assets\Scripts\AnimasiKnalpot.cs" Line="1" Column="1" />
       <File FileName="Assets\Scripts\GabunganTiang.cs" Line="1" Column="1" />

@@ -2,7 +2,7 @@
 using System.Collections;
 using UnityEngine.SceneManagement;
 
-public class PressToStart : MonoBehaviour {
+public class BackToMainMenu : MonoBehaviour {
 
 	public string scene;
 
@@ -22,7 +22,7 @@ public class PressToStart : MonoBehaviour {
 	// Update is called once per frame
 	void Update () {
 
-		if (Input.GetKey(KeyCode.Space) && !loadLock) {
+		if (Input.GetKey (KeyCode.Escape)) {
 			LoadScene ();
 		}
 
@@ -32,6 +32,7 @@ public class PressToStart : MonoBehaviour {
 		loadLock = true;
 		SceneManager.LoadScene (scene);
 	}
+
 
 	public void PlayMusic (){
 		if (music.isPlaying)

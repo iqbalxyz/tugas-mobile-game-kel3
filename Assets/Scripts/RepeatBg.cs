@@ -27,6 +27,10 @@ public class RepeatBg : MonoBehaviour {
 		if (GameController.instance.gameOver == true) {
 			StopBackground ();
 		}
+
+		if (GameController.instance.isBanzai == true) {
+			StopBackground ();
+		}
 	}
 
 	private void Reposisi(){

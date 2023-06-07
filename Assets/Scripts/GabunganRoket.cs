@@ -24,6 +24,10 @@ public class GabunganRoket : MonoBehaviour {
 		if (GameController.instance.gameOver == true) {
 			StopRocket ();
 		}
+
+		if (GameController.instance.isBanzai == true) {
+			StopRocket ();
+		}
 	}
 
 	void SpawnRocket (){

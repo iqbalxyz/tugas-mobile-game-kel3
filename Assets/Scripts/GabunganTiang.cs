@@ -28,7 +28,7 @@ public class GabunganTiang : MonoBehaviour {
 	// Update is called once per frame
 	void Update () {
 		timeSinceLastSpawn += Time.deltaTime;
-		if (GameController.instance.gameOver == false && timeSinceLastSpawn >= spawnRate) {
+		if (GameController.instance.gameOver == false && GameController.instance.isBanzai == false && timeSinceLastSpawn >= spawnRate) {
 			timeSinceLastSpawn = 0;
 			float spawnYPos = Random.Range (tiangMin, tiangMax);
 			tiang [currentTiang].transform.position = new Vector2 (spawnXPos, spawnYPos);
