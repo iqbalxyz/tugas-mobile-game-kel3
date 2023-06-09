@@ -21,7 +21,7 @@ public class RocketBehaviour : MonoBehaviour {
 	void OnTriggerEnter2D (Collider2D col) {
 		if (col.gameObject.CompareTag ("Peluru")) {
 			anim.SetTrigger ("Duar");
-			Destroy (gameObject, 0.2f);
+			Destroy (gameObject, 0.1f);
 		} else if (col.gameObject.CompareTag ("Player")) {
 			Destroy (gameObject);
 		}

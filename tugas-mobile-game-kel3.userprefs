@@ -9,7 +9,7 @@
       <File FileName="Assets\Scripts\InvisibleBarrier.cs" Line="1" Column="1" />
       <File FileName="Assets\Scripts\AnimasiKnalpot.cs" Line="1" Column="1" />
       <File FileName="Assets\Scripts\GabunganTiang.cs" Line="1" Column="1" />
-      <File FileName="Assets\Scripts\RocketBehaviour.cs" Line="24" Column="31" />
+      <File FileName="Assets\Scripts\RocketBehaviour.cs" Line="24" Column="28" />
       <File FileName="Assets\Scripts\Tiang.cs" Line="1" Column="1" />
       <File FileName="Assets\Scripts\MoveLeft.cs" Line="1" Column="1" />
       <File FileName="Assets\Scripts\Pesawat.cs" Line="1" Column="1" />
@@ -17,6 +17,7 @@
       <File FileName="Assets\Scripts\GameController.cs" Line="1" Column="1" />
       <File FileName="Assets\Scripts\BackToMainMenu.cs" Line="1" Column="1" />
       <File FileName="Assets\Scripts\GabunganBanzai.cs" Line="1" Column="1" />
+      <File FileName="Assets\Scripts\MainMenu.cs" Line="1" Column="1" />
     </Files>
   </MonoDevelop.Ide.Workbench>
   <MonoDevelop.Ide.DebuggingService.Breakpoints>

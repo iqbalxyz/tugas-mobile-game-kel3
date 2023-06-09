@@ -6,8 +6,6 @@ public class BackToMainMenu : MonoBehaviour {
 
 	public string scene;
 
-	private bool loadLock;
-
 	AudioSource music;
 
 	void Awake () {
@@ -29,7 +27,6 @@ public class BackToMainMenu : MonoBehaviour {
 	}
 
 	void LoadScene(){
-		loadLock = true;
 		SceneManager.LoadScene (scene);
 	}
 
